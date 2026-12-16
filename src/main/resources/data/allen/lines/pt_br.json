@@ -1,0 +1,478 @@
+{
+ "_comentario": [
+  "Falas do Allen (pt-BR). Tags {happy},{sad},{angry},{scared},{sleepy},{embarrassed},{love},{excited},{hot} mudam a emoção. Placeholders: {player}, {item}."
+ ],
+ "greet_first": [
+  "{excited}Oi, {player}! Eu sou o Allen, vim de muito longe... e esse planeta é QUENTE demais. Mas com você por perto eu aguento!",
+  "{excited}Um terráquee! Posso te seguir? Prometo não atirar em você. Muito."
+ ],
+ "stranger": [
+  "{scared}Hm? Eu não te conheço. Já tenho alguém com quem andar.",
+  "Desculpa, só atendo a quem me adotou."
+ ],
+ "pat_ok": [
+  "{happy}Hehe... isso é bom.",
+  "{happy}Minhas antenas gostam disso!",
+  "{happy}Nhhn, pode continuar.",
+  "{happy}Carinho na cabeça: aprovado por 3 olhos em 3."
+ ],
+ "pat_love": [
+  "{love}Ai, não para não...",
+  "{love}Meus três olhos fecham sozinhos quando faz isso.",
+  "{love}Você sabe mesmo como me derreter. Literalmente, com esse calor."
+ ],
+ "pat_many": [
+  "{embarrassed}Ok ok ok, já chega! Tô todo... toda... tode vermelhe!",
+  "{embarrassed}Tá bom, vão olhar! Para de me fazer cafuné desse jeito!"
+ ],
+ "pat_reject": [
+  "{angry}Agora não, {player}. Tô de mau humor.",
+  "{angry}Mão fora da cabeça. Depois a gente conversa."
+ ],
+ "pat_stranger": [
+  "{scared}Ei! Quem deixou você encostar nas minhas antenas?",
+  "{scared}Opa, sem intimidade!"
+ ],
+ "eat_thanks": [
+  "Nham! Valeu.",
+  "Obrigade, tava precisando.",
+  "Delícia terráquea."
+ ],
+ "eat_love": [
+  "{excited}{item}?! Meu favorito do planeta inteiro!",
+  "{happy}Hmmm, {item}. Você me conhece."
+ ],
+ "eat_dislike": [
+  "{angry}{item}?! Isso nem em Verdélia a gente come.",
+  "{angry}Eca. Não. Nunca."
+ ],
+ "not_hungry": [
+  "Tô sem fome agora, mas guarda pra depois."
+ ],
+ "gift_rare": [
+  "{excited}{item}?! Pra mim?! Tô quase... AAAH!",
+  "{excited}Isso é muito valioso! Vou cuidar bem."
+ ],
+ "gift_common": [
+  "Valeu pelo {item}! Vou guardar na mochila.",
+  "{happy}Ganhei {item}. Obrigade!"
+ ],
+ "inventory_full": [
+  "{sad}Minha mochila encheu. Dá pra esvaziar um pouco?",
+  "Sem espaço aqui. Vou deixar cair no chão."
+ ],
+ "cmd_stay": [
+  "Beleza, fico aqui. Mas se tiver sol eu vou procurar sombra.",
+  "Tá bom, vou esperar aqui paradinhe."
+ ],
+ "cmd_follow": [
+  "Bora! Atrás de você.",
+  "Voltando a te seguir!"
+ ],
+ "cmd_task_stop": [
+  "Ok, parei o serviço.",
+  "Tarefa cancelada. Voltei a te acompanhar."
+ ],
+ "cmd_home_set": [
+  "{happy}Aqui vai ser minha casa. Um cantinho com sombra, por favor!"
+ ],
+ "cmd_home_go": [
+  "Indo pra casa. Meus pés agradecem."
+ ],
+ "cmd_home_none": [
+  "Você ainda não me mostrou onde é minha casa (nesta dimensão)."
+ ],
+ "home_arrived": [
+  "Cheguei em casa. Vou ficar por aqui."
+ ],
+ "home_stuck": [
+  "{sad}Não consegui chegar em casa... tem alguma coisa no caminho."
+ ],
+ "hug_refuse": [
+  "{embarrassed}Agora não... ainda tô meio sem graça do último.",
+  "Mais tarde, tá? Preciso de um tempinho."
+ ],
+ "hug_ask_yes": [
+  "{love}Vem cá!",
+  "{embarrassed}Ah... tá bom, vem."
+ ],
+ "hug_start": [
+  "{excited}VEM CÁ, {player}!!",
+  "{excited}Eu preciso de um abraço agora mesmo! Ou melhor: você precisa!"
+ ],
+ "hug_awkward": [
+  "{embarrassed}Ah... é... desculpa... meu abraço é meio... volumoso.",
+  "{embarrassed}Ops! Tá conseguindo respirar aí?",
+  "{embarrassed}Eu juro que sou menor do que pareço de frente."
+ ],
+ "hug_awkward2": [
+  "{embarrassed}Tá tudo bem aí embaixo? Meu peitoral não foi feito pra abraço de verdade...",
+  "{embarrassed}Pronto, pronto! Pode vir à tona!"
+ ],
+ "hug_end": [
+  "{embarrassed}Eh... foi mal, hehe. Mas foi um bom abraço, né?",
+  "{embarrassed}Vamos fingir que isso não foi constrangedor.",
+  "{love}Valeu. Eu precisava disso... e você também, pelo visto!"
+ ],
+ "armor_equipped": [
+  "{happy}Vesti {item}. Por baixo ainda tô de biquíni, claro."
+ ],
+ "laser_fire": [
+  "Pew!",
+  "{angry}Toma essa!",
+  "{angry}Laser na cara!",
+  "{angry}Tecnologia alienígena, bebê!"
+ ],
+ "kill_creeper": [
+  "Ufa. Esse chiado me dá arrepio nas antenas.",
+  "Creeper detonado... de longe, do jeito que eu gosto."
+ ],
+ "kill_enderman": [
+  "Eu mirei nos olhos... Mas não olha de volta, hein!"
+ ],
+ "kill_boss": [
+  "{excited}VOCÊ DERROTOU ISSO?! Eu tô... eu preciso... VEM CÁ!",
+  "{excited}Que força! Nem em Verdélia vi algo assim!"
+ ],
+ "kill_generic": [
+  "Mais um pra conta.",
+  "Boa! Elu nem viu de onde veio.",
+  "Limpou. Podemos seguir."
+ ],
+ "owner_death": [
+  "{sad}Não... não, não, não... {player}!",
+  "{sad}Você caiu... eu vou te esperar voltar."
+ ],
+ "owner_respawn": [
+  "{excited}Você voltou! Nunca mais me assusta assim!",
+  "{happy}Que alívio, {player}. Tô feliz de te ver inteiro... ou quase."
+ ],
+ "allen_hurt_by_owner": [
+  "{sad}Ei! Doeu... por que você fez isso?",
+  "{angry}Isso foi de propósito?"
+ ],
+ "allen_hurt": [
+  "{angry}Aí! Isso doeu!",
+  "{scared}Ei, cuidado!",
+  "{angry}Quem foi?!"
+ ],
+ "allen_low_hp": [
+  "{scared}Tô muito machucade... preciso descansar.",
+  "{sad}Minha vida tá no fim, {player}."
+ ],
+ "owner_found": [
+  "{happy}Te achei! Demorou, hein?",
+  "{happy}Ah, finalmente. Já tava ficando sem assunto."
+ ],
+ "owner_low_hp": [
+  "{scared}{player}, sua vida tá quase no fim! Cuidado!",
+  "{scared}Corre! Você tá muito ferido!"
+ ],
+ "owner_hurt": [
+  "Ai, essa pareceu doer. Tá bem?",
+  "Se machucou? Deixa que eu cubro."
+ ],
+ "owner_sleep": [
+  "Boa noite, {player}. Eu fico de guarda.",
+  "Dorme bem. Tô de olho com os três."
+ ],
+ "owner_wake": [
+  "Bom dia! Já é hora de levantar?",
+  "{happy}Acordou! Dormiu bem?"
+ ],
+ "nether_refuse": [
+  "{angry}NÃO. Eu não vou nesse forno. Já basta o calor daqui.",
+  "{angry}Nether? De biquíni? Nem pensar, {player}!",
+  "{angry}Pode ir sozinhe. Eu espero aqui, na sombra."
+ ],
+ "nether_radio": [
+  "{angry}Tô aqui no Overworld, esperando. Aí é quente demais pra mim!",
+  "{sad}Volta inteiro, tá? Eu fico aqui perto do portal.",
+  "{hot}Só de imaginar o calor daí minhas antenas já derretem."
+ ],
+ "hunger_low": [
+  "Tô com fome... será que tem comida na mochila?",
+  "{sad}Meu estômago tá roncando. Me dá algo pra comer?"
+ ],
+ "hunger_critical": [
+  "{sad}Tô com MUITA fome, {player}!",
+  "{sad}Se eu não comer logo vou desmaiar!"
+ ],
+ "hunger_starving": [
+  "{sad}Estou passando mal de fome...",
+  "{sad}Sem comida eu não aguento mais."
+ ],
+ "idle": [
+  "Sabia que em Verdélia a gente tem seis luas? Aqui só uma. Falta de capricho.",
+  "Seus planetas têm muito verde. Gostei.",
+  "Minhas antenas captam rádio terráquea. É tudo música ruim.",
+  "Será que existe um bioma frio de verdade por aqui? Tô precisando."
+ ],
+ "idle_hot": [
+  "{hot}Esse sol tá me cozinhando...",
+  "{hot}Quem inventou o dia? Isso é crueldade.",
+  "{hot}Tô suando... será que alien também derrete?",
+  "{hot}Procura uma sombra, por favor?"
+ ],
+ "lonely": [
+  "{sad}{player}? Tá longe demais...",
+  "{sad}Cadê você? Fiquei sozinhe."
+ ],
+ "lava_near": [
+  "{scared}Lava! Quente demais! Sai daqui!",
+  "{scared}Isso é o Nether escapando?!"
+ ],
+ "creeper_fuse": [
+  "{scared}CREEPER! CORRE!",
+  "{scared}Tá chiando! Tá chiando!"
+ ],
+ "rain_start": [
+  "{happy}Chuva! Finalmente refrescou!",
+  "{happy}Que delícia, água! Pode chover mais."
+ ],
+ "rain_stop": [
+  "{hot}A chuva acabou... o calor volta."
+ ],
+ "thunder": [
+  "{scared}Raio! Parece o meu laser, só que maior!",
+  "{scared}Ai, esse trovão arrepiou minhas antenas!"
+ ],
+ "night_start": [
+  "{happy}Anoiteceu! Que alívio, agora dá pra respirar.",
+  "{happy}Noite: meu horário preferido."
+ ],
+ "morning": [
+  "{hot}Lá vem o sol de novo...",
+  "{hot}Amanheceu. Quer dizer, o forno ligou."
+ ],
+ "heat_day": [
+  "{hot}Já tá quente. Me avisa se achar uma sombra.",
+  "{hot}Esse calor é de derreter alien."
+ ],
+ "biome_hot": [
+  "{hot}Deserto?! Isso é pior que o Nether! Vamos sair daqui!",
+  "{hot}Esse lugar é o inferno disfarçado de areia."
+ ],
+ "biome_cold": [
+  "{happy}Frio! Finalmente um clima bom pra mim!",
+  "{excited}Neve! Quase igual a Verdélia no inverno... de biquíni mesmo!"
+ ],
+ "biome_water": [
+  "{happy}Água por todo lado! Posso dar um mergulho depois?"
+ ],
+ "biome_jungle": [
+  "{hot}Selva: calor e umidade. Me deu saudades do ar-condicionado."
+ ],
+ "biome_cherry": [
+  "{love}Que lindo... as árvores rosas me lembram as luas de casa."
+ ],
+ "biome_deepdark": [
+  "{scared}Aqui é muito escuro... e tem algo ouvindo a gente. Silêncio."
+ ],
+ "biome_mushroom": [
+  "{excited}Cogumelos gigantes! Isso aqui parece até o meu planeta!"
+ ],
+ "biome_swamp": [
+  "{hot}Pântano: quente e fedido. Que combinação."
+ ],
+ "biome_lush": [
+  "{happy}Que cavernas lindas! Cheias de verde, tô em casa."
+ ],
+ "biome_dripstone": [
+  "{happy}Estalactites! Cuidado com a cabeça, {player}."
+ ],
+ "rare_nether_star": [
+  "{excited}Uma estrela do Nether?! Isso é energia pura!"
+ ],
+ "rare_elytra": [
+  "{excited}ASAS?! Você vai voar?! Me leva junto!"
+ ],
+ "rare_totem": [
+  "{excited}Um totem! Isso me deixa bem mais tranquilo."
+ ],
+ "rare_apple": [
+  "{excited}Uma maçã dourada! Tá brilhando mais que minhas antenas!"
+ ],
+ "rare_netherite": [
+  "{excited}{item}?! Isso é material de nave espacial!"
+ ],
+ "rare_big": [
+  "{excited}{item}!? Que tesouro! Meus três olhos estão brilhando!"
+ ],
+ "rare_diamond": [
+  "{excited}Diamante! Brilha mais que meu laser!",
+  "{excited}{item}! Boa, {player}!"
+ ],
+ "rare_medium": [
+  "{happy}Opa, {item}! Que raro.",
+  "{happy}Que achado legal: {item}!"
+ ],
+ "rare_emerald": [
+  "{happy}Uma esmeralda! Minha cor favorita."
+ ],
+ "rare_small": [
+  "Olha só, {item}. Sempre útil.",
+  "Boa, achou {item}."
+ ],
+ "sleep_go": [
+  "{sleepy}Hora de dormir... vou procurar uma cama.",
+  "{sleepy}Que sono. Vou deitar um pouquinho."
+ ],
+ "sleep_wake": [
+  "{sleepy}Hm? Acordei...",
+  "{sleepy}Já acabou a soneca?"
+ ],
+ "task_wood_start": [
+  "Beleza, vou derrubar umas árvores. Sem machado vai demorar mais.",
+  "Hora de cortar lenha. Pode deixar!"
+ ],
+ "task_ore_start": [
+  "Vou procurar minérios expostos por perto. Me deixa uma picareta na mochila!",
+  "Mineração ligada!"
+ ],
+ "task_crops_start": [
+  "Vou colher o que tiver maduro e replantar."
+ ],
+ "task_none_found": [
+  "Não achei nada por perto pra fazer. Me leva pra outro lugar?",
+  "Nada pra fazer aqui por enquanto."
+ ],
+ "task_no_axe": [
+  "Sem machado... vou cortar na mão mesmo."
+ ],
+ "task_no_pickaxe": [
+  "{sad}Preciso de uma picareta na mochila pra minerar."
+ ],
+ "task_done": [
+  "Terminei o serviço!"
+ ],
+ "task_batch_done": [
+  "Pronto, terminei essa leva.",
+  "Mais uma leva. Tá na mochila."
+ ],
+ "task_replant": [
+  "Plantei uma muda pra árvore voltar."
+ ],
+ "ore_found": [
+  "{excited}Achei minério!",
+  "Mais um pra mochila."
+ ],
+ "act_wiggle": [
+  "{happy}Tá, tá, olha só o rebolado!",
+  "{excited}Plac plac! Gostou do show?"
+ ],
+ "act_wink": [
+  "{love}*pisca* Só pra você, {player}~",
+  "{happy}Ó o charme alienígena!"
+ ],
+ "act_pout": [
+  "{angry}Hmpf! Não tô emburrade, tá?!",
+  "{embarrassed}Ninguém falou nada e eu já tô com raiva."
+ ],
+ "act_pose": [
+  "{excited}Pose de capa de revista intergaláctica!",
+  "{happy}Fotogênique, eu? Elu sempre foi."
+ ],
+ "build_start": [
+  "{excited}Ok, vou fazer uma sombrinha. Esse sol do Overworld tá me matando!",
+  "{hot}Vou construir um abrigo, tô derretendo aqui."
+ ],
+ "build_done": [
+  "{happy}Pronto! Sombra, finalmente.",
+  "{love}Ficou fofo, né? Meu cantinho!"
+ ],
+ "build_no_blocks": [
+  "{sad}Preciso de pelo menos 21 blocos iguais na mochila pra construir.",
+  "{sad}Sem blocos suficientes... me dá uns 21 do mesmo tipo?"
+ ],
+ "build_no_site": [
+  "{sad}Não achei um lugar plano e livre pra construir aqui perto."
+ ],
+ "butt_pat": [
+  "{happy}Hihi! Tá, essa foi boa.",
+  "{love}Ai... pode continuar~"
+ ],
+ "butt_pat_many": [
+  "{embarrassed}Tá, tá, já chega de pat!",
+  "{embarrassed}Você tá abusando da sorte, hein?"
+ ],
+ "butt_stranger": [
+  "{angry}Ei! Quem deu permissão?!",
+  "{angry}Mãos pra você, desconhecide!"
+ ],
+ "smack_surprise": [
+  "{scared}KYAA!",
+  "{scared}Eeep!!"
+ ],
+ "smack_tsundere": [
+  "{tsundere}B-baka! N-não que eu tenha gostado!",
+  "{tsundere}Não olha! Não foi nada! Tá?!"
+ ],
+ "lounge_ok": [
+  "{happy}Vou deitar um pouquinho, tá bom!",
+  "{sleepy}Cama... eu vou te usar só pra descansar."
+ ],
+ "lounge_end": [
+  "{happy}Pronto, descansei!",
+  "{sleepy}Aah, que preguiça... mas vamos lá."
+ ],
+ "lounge_no_bed": [
+  "{sad}Não achei nenhuma cama livre por aqui."
+ ],
+ "slam": [
+  "{excited}BUTT SLAM!",
+  "{angry}Toma essa bundada!"
+ ],
+ "slam_start": [
+  "{angry}Sai da frente!",
+  "{excited}Segura essa!"
+ ],
+ "slam_wall": [
+  "{excited}Combo na parede! Ouch!",
+  "{excited}Esmagade contra a parede!"
+ ],
+ "lounge_start": [
+  "{sleepy}Hora de dar uma deitadinha.",
+  "{happy}Cama livre! É minha."
+ ],
+ "lounge_change": [
+  "{happy}Mudei de posição, tava formigando.",
+  "{sleepy}Hmm, assim fica melhor."
+ ],
+ "lounge_butt": [
+  "{embarrassed}Esta pose é... só pra alongar, tá?!",
+  "{happy}Alongando! Não olha demais!"
+ ],
+ "stuck_fence": [
+  "{scared}Me ajuda humano, o seu alien tá preso preso!",
+  "{scared}Humano! O seu alien tá preso preso, me ajuda!"
+ ],
+ "stuck_free": [
+  "{happy}Ufa! Tô livre! Não conta pra ninguém, tá?",
+  "{embarrassed}A gente nunca mais fala disso."
+ ],
+ "quirk_dance": [
+  "{excited}Deu vontade de dançar!",
+  "{happy}Ninguém tá olhando... ou tá?"
+ ],
+ "quirk_stretch": [
+  "{sleepy}Aaah, preciso me espreguiçar.",
+  "{sleepy}Minhas costas tão estalando, hehe."
+ ],
+ "quirk_fan": [
+  "{hot}Que calor! Esse sol é demais pra uma alien.",
+  "{hot}*se abana* Overworld, você tá exagerando."
+ ],
+ "quirk_wave": [
+  "{happy}Ei, {player}! Tô aqui!",
+  "{excited}Oi oi oi!"
+ ],
+ "quirk_antenna": [
+  "{happy}Arrumando as antenas, um segundinho.",
+  "{embarrassed}Tá, é que elas ficam descabeladas."
+ ],
+ "quirk_flower": [
+  "{love}Olha, uma florzinha! Cheirosa!",
+  "{happy}Posso só cheirar essa aqui rapidinho?"
+ ]
+}

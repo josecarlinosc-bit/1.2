@@ -1,0 +1,22 @@
+{
+  "butt_clap": {
+    "subtitle": "subtitles.allen.butt_clap",
+    "sounds": [
+      "allen:clap1",
+      "allen:clap2"
+    ]
+  },
+  "butt_slam": {
+    "subtitle": "subtitles.allen.butt_slam",
+    "sounds": [
+      "allen:slam"
+    ]
+  },
+  "butt_yipe": {
+    "subtitle": "subtitles.allen.butt_yipe",
+    "sounds": [
+      "allen:yipe1",
+      "allen:yipe2"
+    ]
+  }
+}

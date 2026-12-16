@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "allen",
+  "version": "${version}",
+  "name": "Allen, o Alien",
+  "description": "Allen é elu, um(e) alien de 3 olhos e antenas 3D que odeia calor, usa biquíni, tem uma arma laser clássica e sente tudo de verdade: antenas, olhos e abraços reagem às emoções.",
+  "authors": ["Você + Claude"],
+  "license": "MIT",
+  "icon": "assets/allen/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.allenmod.allen.AllenMod"],
+    "client": ["com.allenmod.allen.client.AllenClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
