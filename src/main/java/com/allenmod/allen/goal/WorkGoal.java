@@ -230,8 +230,9 @@ public class WorkGoal extends Goal {
 					}
 				}
 			}
+			final BlockPos sortRef = bestPos;
 			cluster.sort((a, b) -> a.getY() != b.getY() ? Integer.compare(a.getY(), b.getY())
-					: Double.compare(a.getSquaredDistance(bestPos), b.getSquaredDistance(bestPos)));
+										: Double.compare(a.getSquaredDistance(sortRef), b.getSquaredDistance(sortRef)));
 			queue.addAll(cluster);
 			treeBase = cluster.get(0);
 			navPos = treeBase;
