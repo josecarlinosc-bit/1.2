@@ -1392,7 +1392,7 @@ public class AllenEntity extends PathAwareEntity {
 
 	/** Todo pulo faz um "CLAP" engraçado. */
 	@Override
-	protected void jump() {
+		public void jump() {
 		super.jump();
 		if (!getWorld().isClient) {
 			getWorld().playSound(null, getX(), getY(), getZ(), ModSounds.BUTT_CLAP, SoundCategory.NEUTRAL, 0.9f,
