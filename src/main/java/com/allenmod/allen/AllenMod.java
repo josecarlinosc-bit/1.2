@@ -54,7 +54,7 @@ public class AllenMod implements ModInitializer {
 		registerCommands();
 	}
 
-	private static List<AllenEntity> ownedBy(ServerWorld world, ServerPlayerEntity player) {
+		public static List<? extends AllenEntity> ownedBy(ServerWorld world, ServerPlayerEntity player) {
 		return world.getEntitiesByType(TypeFilter.instanceOf(AllenEntity.class),
 				a -> player.getUuid().equals(a.getOwnerUuid()));
 	}
